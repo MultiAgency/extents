@@ -922,8 +922,8 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  tar@7.5.23:
-    resolution: {integrity: sha512-lkukzdoGngZHJZXxW4S/E4Fp9ghTDlyZXrQGRNoJ/LXvDKcXUTq2sg5yQe74po7Voea6n/IN09+wE/QvJMiifA==}
+  tar@7.5.24:
+    resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
   tinybench@6.2.3:
@@ -1642,7 +1642,7 @@ snapshots:
       '@scure/bip32': 2.4.0
       '@scure/bip39': 2.4.0
       '@zorsh/zorsh': 0.5.2
-      tar: 7.5.23
+      tar: 7.5.24
       zod: 4.6.7
     optionalDependencies:
       '@hot-labs/near-connect': 0.12.0
@@ -1714,7 +1714,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  tar@7.5.23:
+  tar@7.5.24:
     dependencies:
       '@isaacs/fs-minipass': 4.0.1
       chownr: 3.0.0
